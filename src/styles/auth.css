@@ -1,0 +1,32 @@
+/* דפי ההתחברות וההרשמה: הטופס שבתוך הדף הלבן */
+.auth-form {
+  display: grid;
+  gap: 1rem;
+  padding: 1.5rem 1.25rem;
+}
+
+.auth-form .button {
+  justify-self: start;
+}
+
+.field {
+  display: grid;
+  gap: 0.35rem;
+}
+
+.field-label {
+  font-weight: 600;
+}
+
+.form-error {
+  margin: 0;
+  padding: 0.6rem 0.8rem;
+  border-radius: 4px;
+  background: var(--danger-wash);
+  color: var(--danger);
+  font-weight: 600;
+}
+
+.auth-switch {
+  margin: 1.25rem 0 0;
+}

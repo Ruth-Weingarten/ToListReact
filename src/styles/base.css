@@ -1,0 +1,112 @@
+/* בסיס משותף לכל הדפים: צבעים, גופנים, מעטפת העמוד, שדות וכפתורים */
+@import url('https://fonts.googleapis.com/css2?family=Assistant:wght@400;600&family=Secular+One&display=swap');
+
+:root {
+  --ink: #17313b;
+  --ink-soft: #55707a;
+  --desk: #e6ecee;
+  --paper: #ffffff;
+  --line: #d3dde1;
+  --marker: #ffe066;
+  --done: #23806a;
+  --danger: #b3362f;
+  --danger-wash: #fbeceb;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--desk);
+  color: var(--ink);
+  font-family: 'Assistant', 'Segoe UI', Arial, sans-serif;
+  font-size: 18px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 34rem;
+  margin-inline: auto;
+  padding: 3.5rem 1.25rem 4rem;
+}
+
+.page-header {
+  margin-bottom: 1.75rem;
+}
+
+/* הכותרת מסומנת בפס של מרקר צהוב */
+.page-title {
+  display: inline-block;
+  margin: 0;
+  padding-inline: 0.15em;
+  font-family: 'Secular One', 'Assistant', sans-serif;
+  font-size: clamp(2.25rem, 8vw, 3.25rem);
+  font-weight: 400;
+  line-height: 1.15;
+  background: linear-gradient(transparent 58%, var(--marker) 58%, var(--marker) 92%, transparent 92%);
+}
+
+.page-lead {
+  max-width: 34ch;
+  margin: 0.9rem 0 0;
+  color: var(--ink-soft);
+}
+
+/* הדף הלבן: כמו בלוק כתיבה עם פס הדבקה בראשו */
+.sheet {
+  overflow: hidden;
+  background: var(--paper);
+  border-top: 6px solid var(--ink);
+  border-radius: 6px;
+  box-shadow: 0 1px 0 var(--line), 0 16px 30px -20px rgba(23, 49, 59, 0.55);
+}
+
+.field-input {
+  width: 100%;
+  padding: 0.7rem 0.85rem;
+  border: 1.5px solid var(--line);
+  border-radius: 4px;
+  background: var(--paper);
+  color: inherit;
+  font: inherit;
+}
+
+.field-input::placeholder {
+  color: var(--ink-soft);
+}
+
+.button {
+  padding: 0.7rem 1.4rem;
+  border: 0;
+  border-radius: 4px;
+  background: var(--ink);
+  color: #fff;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.button:hover {
+  background: #24505f;
+}
+
+.button:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
+.text-link {
+  color: var(--ink);
+  font-weight: 600;
+  text-underline-offset: 0.2em;
+}
+
+:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 2px;
+}

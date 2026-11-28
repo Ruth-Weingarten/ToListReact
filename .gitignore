@@ -1,0 +1,12 @@
+# Dependencies
+node_modules/
+
+# Production build
+build/
+
+# Local environment files
+.env.local
+.env.*.local
+
+# Logs
+npm-debug.log*
